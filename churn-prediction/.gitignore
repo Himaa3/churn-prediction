@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+model_artifacts/*.joblib
+model_artifacts/*.json
+data/*.csv
+.ipynb_checkpoints/
+.DS_Store
+*.log
+.pytest_cache/
